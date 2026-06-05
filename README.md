@@ -15,7 +15,7 @@ Learn Decision Trees and Random Forests for classification.
 6. Analyzed Feature Importance
 7. Performed Cross Validation
 # Results
-- Decision Tree Accuracy: XX%
-- Random Forest Accuracy: XX%
+- Decision Tree Accuracy: 0.7804878048780488
+- Random Forest Accuracy: 0.9853658536585366
 # Conclusion
 Random Forest achieved better performance and reduced overfitting compared to a single Decision Tree.
